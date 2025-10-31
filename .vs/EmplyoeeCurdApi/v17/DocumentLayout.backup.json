@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|d:\\c-sharp-fullcourse-2025\\empcurdopration\\server\\repository\\emprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|solutionrelative:repository\\emprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|d:\\c-sharp-fullcourse-2025\\empcurdopration\\server\\helper\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|solutionrelative:helper\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|d:\\c-sharp-fullcourse-2025\\empcurdopration\\server\\controllers\\emplyoeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|solutionrelative:controllers\\emplyoeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|d:\\c-sharp-fullcourse-2025\\empcurdopration\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|d:\\c-sharp-fullcourse-2025\\empcurdopration\\server\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|d:\\c-sharp-fullcourse-2025\\empcurdopration\\server\\repository\\iemprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E0D984-8CF5-4C2B-A930-20D1457DC7F1}|EmplyoeeCurdApi.csproj|solutionrelative:repository\\iemprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBConnection.cs",
+              "DocumentMoniker": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Helper\\DBConnection.cs",
+              "RelativeDocumentMoniker": "Helper\\DBConnection.cs",
+              "ToolTip": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Helper\\DBConnection.cs",
+              "RelativeToolTip": "Helper\\DBConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:58:45.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmpRepository.cs",
+              "DocumentMoniker": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Repository\\IEmpRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IEmpRepository.cs",
+              "ToolTip": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Repository\\IEmpRepository.cs",
+              "RelativeToolTip": "Repository\\IEmpRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:56:08.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpRepository.cs",
+              "DocumentMoniker": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Repository\\EmpRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\EmpRepository.cs",
+              "ToolTip": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Repository\\EmpRepository.cs",
+              "RelativeToolTip": "Repository\\EmpRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:55:32.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmplyoeeController.cs",
+              "DocumentMoniker": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Controllers\\EmplyoeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmplyoeeController.cs",
+              "ToolTip": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Controllers\\EmplyoeeController.cs",
+              "RelativeToolTip": "Controllers\\EmplyoeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:35:00.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:05:50.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "D:\\C-Sharp-Fullcourse-2025\\EmpCurdOpration\\server\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:36:13.082Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
